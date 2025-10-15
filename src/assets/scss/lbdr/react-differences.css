@@ -1,0 +1,22 @@
+.rna-container .alert {
+  border-radius: 4px;
+}
+.rna-container .alert button.close {
+  color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.rna-container .alert button.close span {
+  margin-top: -4px;
+}
+
+@media (max-width: 991px) {
+  .sidebar .nav > li.active.active-pro {
+    position: relative;
+    bottom: unset;
+  }
+}
+#bodyClick {
+  position: absolute;
+}/*# sourceMappingURL=react-differences.css.map */

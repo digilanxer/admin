@@ -1,0 +1,88 @@
+{
+  "homepage": "https://admin.digilanxer.com",
+  "name": "digilancerdmin",
+  "version": "2.0.1",
+  "dependencies": {
+    "@ckeditor/ckeditor5-build-classic": "^39.0.2",
+    "@ckeditor/ckeditor5-react": "^6.3.0",
+    "@emotion/react": "^11.11.1",
+    "@emotion/styled": "^11.11.0",
+    "@fortawesome/fontawesome-free": "5.15.2",
+    "@mui/icons-material": "^5.14.3",
+    "@mui/material": "^5.14.5",
+    "@mui/x-data-grid": "^6.11.1",
+    "antd": "^5.4.2",
+    "axios": "^1.4.0",
+    "bootstrap": "^5.3.7",
+    "chart.js": "^4.3.0",
+    "ckeditor4-react": "^4.2.0",
+    "country-state-city": "^3.1.4",
+    "font-awesome": "^4.7.0",
+    "gulp": "^5.0.1",
+    "gulp-append-prepend": "1.0.9",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^3.0.1",
+    "moment": "^2.29.4",
+    "papaparse": "^5.4.1",
+    "react": ">=16.8.0",
+    "react-bootstrap": "2.7.3",
+    "react-chartist": "^0.14.4",
+    "react-chartjs-2": "^5.2.0",
+    "react-csv-reader": "^4.0.0",
+    "react-dom": "^18.2.0",
+    "react-drag-drop-files": "^2.3.10",
+    "react-dropzone": "^14.2.3",
+    "react-icons": "^4.10.1",
+    "react-paginate": "^8.2.0",
+    "react-pdf": "^10.0.1",
+    "react-phone-input-2": "^2.15.1",
+    "react-popover": "^0.5.10",
+    "react-router": "6.10.0",
+    "react-router-dom": "5.2.0",
+    "react-scripts": "^5.0.1",
+    "react-select": "^5.7.4",
+    "react-switch": "^7.0.0",
+    "react-table": "^7.8.0",
+    "react-tabulator": "^0.18.1",
+    "react-timezone-select": "^3.2.3",
+    "react-tooltip": "^5.19.0",
+    "reactstrap": "8.8.1",
+    "recharts": "^2.7.2",
+    "sass": "1.53.0",
+    "start": "^5.1.0",
+    "styled-components": "^6.0.0"
+  },
+  "optionalDependencies": {
+    "jquery": "3.5.1",
+    "typescript": "4.7.4"
+  },
+  "scripts": {
+    "start": "set PORT=3006 && react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "install:clean": "rmdir /s /q node_modules && del package-lock.json && npm install && npm start",
+    "compile:scss": "sass src/assets/scss/light-bootstrap-dashboard-pro-react.scss src/assets/css/light-bootstrap-dashboard-pro-react.css",
+    "minify:scss": "sass src/assets/scss/light-bootstrap-dashboard-pro-react.scss src/assets/css/light-bootstrap-dashboard-pro-react.min.css --style compressed",
+    "build:scss": "npm run compile:scss && npm run minify:scss"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "description": "![version](https://img.shields.io/badge/version-2.0.1-blue.svg) ![license](https://img.shields.io/badge/license-MIT-blue.svg) [![GitHub issues open](https://img.shields.io/github/issues/creativetimofficial/light-bootstrap-dashboard-react.svg?maxAge=2592000)]() [![GitHub issues closed](https://img.shields.io/github/issues-closed-raw/creativetimofficial/light-bootstrap-dashboard-react.svg?maxAge=2592000)]() [![Chat](https://img.shields.io/badge/chat-on%20discord-7289da.svg)](https://discord.gg/E4aHAQy)",
+  "main": "gulpfile.js",
+  "author": "",
+  "license": "ISC"
+}

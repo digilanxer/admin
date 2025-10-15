@@ -1,0 +1,47 @@
+/* .MonthYearDropdown {
+  position: relative;
+  width: 100px;
+  margin-right: 20px;
+}
+
+button {
+    padding: 5px 12px;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.dropdown_content {
+  display: none;
+  font-size: 13px;
+  position: absolute;
+  z-index: 1;
+  min-width: 100px;
+  margin-right: 20px;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+}
+
+.dropdown_content a {
+  color: #000;
+  padding: 8px 10px;
+  text-decoration: none;
+  display: block;
+  transition: 0.1s;
+}
+
+.dropdown_content a:hover {
+  background-color: #4CAF50;
+  color: #fff;
+}
+
+.MonthYearDropdown:hover button {
+  border-radius: 5px;
+}
+
+.MonthYearDropdown:hover .dropdown_content {
+  display: block;
+} */
